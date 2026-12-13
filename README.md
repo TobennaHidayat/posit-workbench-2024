@@ -69,3 +69,4 @@ Sessions run on the Workbench server you connect to, and project files live in t
 Posit Workbench is a product of Posit Software, PBC. R is a project of the R Foundation. Python is maintained by the Python Software Foundation. All trademarks belong to their respective owners.
 
 <!-- m:38f6df4fec -->
+
